@@ -1,14 +1,22 @@
-<?xml version="1.0" standalone="yes"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Multi Plot</title>
+        <item>
+            <title>0.3.40</title>
+            <pubDate>Sun, 29 Nov 2026 03:29:56 GMT</pubDate>
+            <sparkle:version>60</sparkle:version>
+            <sparkle:shortVersionString>0.3.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/TomoyukiH/MultiPlot-Updates/releases/download/v0.3.40/Multi-Plot-0.3.40-60-universal-signed.zip" length="8095727" type="application/octet-stream" sparkle:edSignature="tgccoleBQ+kRRvHYQD0ERrJSAQ1OLttaSFH4A3dNix5Q0fs+ZyCPhI3FtIll2vKsA2E8REfwq2mia234HAzBAg==" />
+        </item>
         <item>
             <title>0.3.39</title>
             <pubDate>Thu, 19 Nov 2026 10:51:27 +0900</pubDate>
             <sparkle:version>59</sparkle:version>
             <sparkle:shortVersionString>0.3.39</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/TomoyukiH/MultiPlot-Updates/releases/download/v0.3.39/Multi-Plot-0.3.39-59-universal-signed.zip" length="8075712" type="application/octet-stream" sparkle:edSignature="o21HYDqwRAaCftox5jVHkPWjcHNQ7N2mHMrxNqNRaKGRZ2Bj0QR8vPccNzVVC1LQ1+P4PZfoSkq1TkQIYo3ODg=="/>
+            <enclosure url="https://github.com/TomoyukiH/MultiPlot-Updates/releases/download/v0.3.39/Multi-Plot-0.3.39-59-universal-signed.zip" length="8075712" type="application/octet-stream" sparkle:edSignature="o21HYDqwRAaCftox5jVHkPWjcHNQ7N2mHMrxNqNRaKGRZ2Bj0QR8vPccNzVVC1LQ1+P4PZfoSkq1TkQIYo3ODg==" />
         </item>
     </channel>
 </rss>

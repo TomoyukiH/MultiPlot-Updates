@@ -3,6 +3,14 @@
     <channel>
         <title>Multi Plot</title>
         <item>
+            <title>0.3.44</title>
+            <pubDate>Sat, 05 Dec 2026 05:13:59 GMT</pubDate>
+            <sparkle:version>64</sparkle:version>
+            <sparkle:shortVersionString>0.3.44</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/TomoyukiH/MultiPlot-Updates/releases/download/v0.3.44/Multi-Plot-0.3.44-64-universal-signed.zip" length="8103580" type="application/octet-stream" sparkle:edSignature="FmwEoA+zmkJQFVvnPAuKEeP0WDiN/oCsIxCPz2vgYbOA1JtjtVTxgzZ4RmdlAYhciLaUa2ihzWUVoDsE9qQqBw==" />
+        </item>
+        <item>
             <title>0.3.43</title>
             <pubDate>Sat, 05 Dec 2026 05:11:45 GMT</pubDate>
             <sparkle:version>63</sparkle:version>
